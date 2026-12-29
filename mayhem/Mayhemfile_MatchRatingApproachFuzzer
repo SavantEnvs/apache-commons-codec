@@ -1,0 +1,8 @@
+project: savantenvs/apache-commons-codec
+target: MatchRatingApproachFuzzer
+cmds:
+  - cmd: /mayhem/target/fuzz/MatchRatingApproachFuzzer
+    env:
+      JAVA_HOME: /opt/toolchains/java/jdk
+    libfuzzer: true
+    timeout: 10

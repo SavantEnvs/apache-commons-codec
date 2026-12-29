@@ -1,0 +1,8 @@
+project: savantenvs/apache-commons-codec
+target: PhoneticEngineFuzzer
+cmds:
+  - cmd: /mayhem/target/fuzz/PhoneticEngineFuzzer
+    env:
+      JAVA_HOME: /opt/toolchains/java/jdk
+    libfuzzer: true
+    timeout: 10

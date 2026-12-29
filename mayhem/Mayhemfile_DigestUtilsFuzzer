@@ -1,0 +1,8 @@
+project: savantenvs/apache-commons-codec
+target: DigestUtilsFuzzer
+cmds:
+  - cmd: /mayhem/target/fuzz/DigestUtilsFuzzer
+    env:
+      JAVA_HOME: /opt/toolchains/java/jdk
+    libfuzzer: true
+    timeout: 10

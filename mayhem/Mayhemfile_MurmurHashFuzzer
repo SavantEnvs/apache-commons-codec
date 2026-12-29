@@ -1,0 +1,8 @@
+project: savantenvs/apache-commons-codec
+target: MurmurHashFuzzer
+cmds:
+  - cmd: /mayhem/target/fuzz/MurmurHashFuzzer
+    env:
+      JAVA_HOME: /opt/toolchains/java/jdk
+    libfuzzer: true
+    timeout: 10

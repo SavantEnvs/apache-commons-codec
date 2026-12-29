@@ -1,0 +1,8 @@
+project: savantenvs/apache-commons-codec
+target: ChecksumFuzzer
+cmds:
+  - cmd: /mayhem/target/fuzz/ChecksumFuzzer
+    env:
+      JAVA_HOME: /opt/toolchains/java/jdk
+    libfuzzer: true
+    timeout: 10
